@@ -15,7 +15,8 @@ class ProductStockLevelController extends AbstractController
 
     protected function updateModel(Product $model): void
     {
-        $this->updateProductEndpoint($model, self::UPDATE_TYPE_PRODUCT_STOCK_LEVEL);
+        return; // disabled because, Bestandsmaschine is active (PIM 11)
+        // $this->updateProductEndpoint($model, self::UPDATE_TYPE_PRODUCT_STOCK_LEVEL);
     }
 }
 
